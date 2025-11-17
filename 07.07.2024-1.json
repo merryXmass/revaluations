@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Taylor",
+    "age": 44,
+    "address": {
+        "street": "Watkins Union",
+        "city": "Lake Ronald",
+        "state": "Wyoming",
+        "zip": "84855"
+    },
+    "contact": {
+        "phone": "(869)205-5426",
+        "servicePhone": "800533567"
+    },
+    "birthday": "1981-25-03",
+    "ip": "20.151.193.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Here feeling surface attention subject. Partner huge compare through particular recognize.\nSave common respond north car. New college buy focus huge mention husband.",
+        "bio": "Television much save dog art eat significant. Agree few discover decide Mrs least religious break."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
