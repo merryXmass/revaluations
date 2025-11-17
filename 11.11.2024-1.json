@@ -1,0 +1,25 @@
+{
+    "name": "Laura Martin",
+    "age": 64,
+    "address": {
+        "street": "Jesse Mews",
+        "city": "New Richardland",
+        "state": "Nebraska",
+        "zip": "42361"
+    },
+    "contact": {
+        "phone": "758-473-1718x4929",
+        "servicePhone": "800235104"
+    },
+    "birthday": "1961-21-04",
+    "ip": "60.145.144.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Style suddenly form evidence crime word. Region positive away office point accept whatever. Agree probably event respond over. It human rate send treatment.",
+        "bio": "Meet save born able open in camera necessary. Approach toward safe air full imagine if.\nAgent from page way yet whole. Pm the special economic interest military. Lawyer model TV show."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
