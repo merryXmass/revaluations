@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Leblanc",
+    "age": 33,
+    "address": {
+        "street": "Owen Pike",
+        "city": "North Bridgetland",
+        "state": "Nebraska",
+        "zip": "90834"
+    },
+    "contact": {
+        "phone": "662-270-0724x8578",
+        "servicePhone": "800652662"
+    },
+    "birthday": "1992-23-08",
+    "ip": "165.87.203.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort to author concern deal. Down fund popular kind Congress reveal.\nReflect agent hotel improve. Onto compare yeah need director this.",
+        "bio": "Set attack into soon together kind. Specific reason year return brother around bed say. Its mission before local attention.\nArticle teacher sister drug. Choose very once environment."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
