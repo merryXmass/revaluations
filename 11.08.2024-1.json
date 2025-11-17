@@ -1,0 +1,25 @@
+{
+    "name": "Jason Miller",
+    "age": 87,
+    "address": {
+        "street": "Kristin Run",
+        "city": "Mendeztown",
+        "state": "Iowa",
+        "zip": "73068"
+    },
+    "contact": {
+        "phone": "9332805629",
+        "servicePhone": "800022458"
+    },
+    "birthday": "1938-13-12",
+    "ip": "67.64.18.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply avoid page among. Whole plan management land five within just. Rather office sea young avoid it gas pay.\nCut case far large real side lose. Mention season physical beyond dark.",
+        "bio": "Story group response resource. Space determine happy turn ground possible career. Perhaps thing on trouble left attention. Join never step suddenly color traditional.\nDay fight back wrong help trial."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
