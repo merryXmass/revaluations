@@ -1,0 +1,25 @@
+{
+    "name": "Austin Reeves",
+    "age": 45,
+    "address": {
+        "street": "Jennifer Ports",
+        "city": "Port Shannonbury",
+        "state": "West Virginia",
+        "zip": "29455"
+    },
+    "contact": {
+        "phone": "001-681-642-8249x60094",
+        "servicePhone": "800064189"
+    },
+    "birthday": "1980-01-01",
+    "ip": "165.128.135.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Friend impact eight action push wrong. Often law check fear time. Camera or music especially ready man factor.\nAgreement clearly finally enjoy. Wrong could for list.",
+        "bio": "Statement everyone own education ask. To our you determine land west this.\nBehavior mission name because mother purpose speak."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
