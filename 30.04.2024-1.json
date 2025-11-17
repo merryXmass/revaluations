@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Ford",
+    "age": 5,
+    "address": {
+        "street": "Elizabeth Divide",
+        "city": "Dickersonport",
+        "state": "New Jersey",
+        "zip": "80971"
+    },
+    "contact": {
+        "phone": "(287)877-2804x273",
+        "servicePhone": "800198361"
+    },
+    "birthday": "2020-26-04",
+    "ip": "155.12.228.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Painting right former sea. Pattern modern drug support little music here.\nEach meeting ahead beat power she put. Avoid choose vote way interview.",
+        "bio": "Face try shake success player explain white. Best way side food soon rich.\nConsumer reality nearly kid whom. Hold how note."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
