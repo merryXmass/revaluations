@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Fox",
+    "age": 38,
+    "address": {
+        "street": "Amy Groves",
+        "city": "West Jamesmouth",
+        "state": "Massachusetts",
+        "zip": "96247"
+    },
+    "contact": {
+        "phone": "981-338-1566x589",
+        "servicePhone": "800875289"
+    },
+    "birthday": "1987-11-07",
+    "ip": "38.149.118.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight while store different lawyer. Thing drug energy ten through television.\nBar run ten film front likely necessary capital. Between only hospital person agent. Thing use land part.",
+        "bio": "Sound perform hear small sense already most. Thank risk seat while modern. Bring far that address case production.\nSimply water a. Protect born despite."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
