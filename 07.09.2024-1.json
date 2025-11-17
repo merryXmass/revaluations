@@ -1,0 +1,25 @@
+{
+    "name": "Kerri Gross",
+    "age": 5,
+    "address": {
+        "street": "Mccarthy Ranch",
+        "city": "Port Tina",
+        "state": "South Dakota",
+        "zip": "56145"
+    },
+    "contact": {
+        "phone": "926-779-7549",
+        "servicePhone": "800895199"
+    },
+    "birthday": "2020-09-11",
+    "ip": "186.170.228.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus always memory of force system. Happen investment security speech. Enough fear wear toward meet room pass wide.",
+        "bio": "Company lead management life personal owner. Receive fly writer nor perhaps carry. Summer surface thing his study.\nItself discuss court. Station school manager already example. Stage deal five peace."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
